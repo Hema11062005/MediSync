@@ -1,0 +1,1 @@
+Patient → Receptionist → Doctor → Laboratory → Pharmacy → Billing → Discharge
